@@ -1,5 +1,4 @@
-import type {HotelService, ServiceResult} from "../services/HotelService.js";
-import type {Guest, GuestInput} from "../model/hotel.js";
+import type {HotelService} from "../services/HotelService.js";
 import type {IncomingMessage, ServerResponse} from "node:http";
 import {isJsonContentType, readJsonBody, sendJson, sendServiceFailure} from "../utils/http.js";
 import {isGuestInput, parsePositiveId} from "../utils/validation.js";
