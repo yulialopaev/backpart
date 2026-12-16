@@ -1,0 +1,25 @@
+GET http://127.0.0.1:3030/api/hello
+###
+
+GET http://127.0.0.1:3030/
+###
+
+GET http://127.0.0.1:3030/client.js
+###
+
+GET http://127.0.0.1:3030/api/hello?name=Maya
+###
+
+GET http://127.0.0.1:3030/api/time
+###
+
+GET http://127.0.0.1:3030/api/users
+###
+
+POST http://127.0.0.1:3030/api/users
+###
+
+PUT http://127.0.0.1:3030/api/users/2
+###
+
+DELETE http://127.0.0.1:3030/api/users/1

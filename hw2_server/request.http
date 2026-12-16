@@ -1,0 +1,13 @@
+GET http://127.0.0.1:3000/api/status
+###
+
+GET http://127.0.0.1:3000/unknown
+
+###
+POST http://127.0.0.1:3000/api/status
+
+###
+GET http://127.0.0.1:3000/hello?name=Yulia
+
+###
+GET http://127.0.0.1:3000/hello

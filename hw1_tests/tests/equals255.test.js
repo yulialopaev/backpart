@@ -25,3 +25,8 @@ describe('checkLessEquals255', () => {
             expect(checkLessEquals255(value)).toBe(expected);
     })
 })
+
+// %s -> фактическая подпись сценария. Заменится первой ячейкой любой строки
+//_caseName -> имя (внутри ф-ии не используется)
+// value - передаваемое значение
+// expected - ожидаемый результат
